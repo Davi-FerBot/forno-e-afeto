@@ -49,4 +49,4 @@ python -m http.server 8000
 
 ---
 
-Projeto desenvolvido por [Davi Fernandes Botelho](https://github.com/Davi-FerBot) para fins de estudo.
+Projeto desenvolvido pela docente para fins de estudo.
